@@ -1,0 +1,2 @@
+2026-06-01 21:37:22,499 - INFO - REQUEST: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001, 'price': None}
+2026-06-01 21:37:22,499 - INFO - RESPONSE: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001, 'orderId': 18572, 'status': 'FILLED', 'avgPrice': 65375.75, 'time': 1780330042.4997613}
